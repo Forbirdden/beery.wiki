@@ -67,7 +67,7 @@ app_win.exe
 ```
 app_x86.appimage
 app_darwin_arm64.dmg
-app.zip
+app_w10_w11.zip
 ``` 
 ## Real example
 ### GitHub releases
