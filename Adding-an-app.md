@@ -6,7 +6,7 @@ First of all [create a fork of beery](https://github.com/Forbirdden/beery/fork),
             "owner": "minceraftpro228", //*
             "repo": "mylauncher", //*
             "display_name": "MincLauncher",
-            "white_back": "true",
+            "back_color": "ffffff",
             "icon": "https://minceraftpro228.com/icon.png", //Make sure that image URL ends in .png, .jpg, .ico etc... 
             "os_overrides": {
                 "launcher_portable_windows_amd64.exe": "WINDOWS P",
