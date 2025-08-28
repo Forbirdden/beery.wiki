@@ -6,6 +6,7 @@ First of all [create a fork of beery](https://github.com/Forbirdden/beery/fork),
             "owner": "minceraftpro228", //*
             "repo": "mylauncher", //*
             "display_name": "MincLauncher",
+            "white_back": "true",
             "icon": "https://minceraftpro228.com/icon.png", //Make sure that image URL ends in .png, .jpg, .ico etc... 
             "os_overrides": {
                 "launcher_portable_windows_amd64.exe": "WINDOWS P",
@@ -19,6 +20,11 @@ First of all [create a fork of beery](https://github.com/Forbirdden/beery/fork),
             }
 ```
 //* - REQUEIRD FIELD
+### Do i need white_back true?
+You do, if your app icon looks goofy in dark theme
+
+<img width="244" height="83" alt="image" src="https://github.com/user-attachments/assets/16fcbebc-75c9-42ee-8dfd-c8c8375b2cd2" />
+
 ### Do i need OS overrides?
 #### Yes, if your app have:
 
