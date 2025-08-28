@@ -20,8 +20,8 @@ First of all [create a fork of beery](https://github.com/Forbirdden/beery/fork),
             }
 ```
 //* - REQUEIRD FIELD
-### Do i need white_back true?
-You do, if your app icon looks goofy in dark theme
+### Do i need back_color?
+You do, if, for example your app icon looks goofy in dark theme
 
 <img width="244" height="83" alt="image" src="https://github.com/user-attachments/assets/16fcbebc-75c9-42ee-8dfd-c8c8375b2cd2" />
 
