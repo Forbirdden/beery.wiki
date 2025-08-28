@@ -91,7 +91,8 @@ app_w10_w11.zip
                 "arm64.dmg": "MACOS ARM64",
                 "x64.dmg": "MACOS",
                 "win": "WINDOWS"
-            },
+            }
+        }
 ```
 
 
